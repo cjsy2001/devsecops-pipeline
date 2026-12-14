@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "archived_reason": null,
+    "body": "This is a personal portfolio repo. Every commit, PR, plane record and document uses the owner's personal identity (the repo-local git config user.name / user.email, GitHub account cjsy2001). No employer name, employer email address, employer tool or internal system is named anywhere in the repo, its history or its PRs. The machine's global git identity is not the personal one, so run `git config user.email` in a fresh clone and set the repo-local value before the first commit. A history rewrite does not clean GitHub pull requests: their refs/pull/N/head keep the original commits.",
+    "created_at": "2026-12-14T20:14:25Z",
+    "evidence": null,
+    "kind": "constraint",
+    "local_id": "MEM-001",
+    "seq": null,
+    "source": "user-initiated",
+    "status": "active",
+    "superseded_by": null,
+    "tags": [
+      "identity",
+      "git",
+      "public-repo"
+    ],
+    "title": "Commits, PRs and plane records carry only the personal identity",
+    "updated_at": "2026-12-14T20:14:25Z"
+  }
+]

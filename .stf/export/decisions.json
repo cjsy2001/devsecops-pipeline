@@ -1,6 +1,7 @@
 [
   {
     "consequences": "The plan must verify Container Apps consumption availability and pricing in eastus. Cost is governed by NFR-004 and the teardown.",
+    "corrects": [],
     "created_at": "2026-09-25T17:20:51Z",
     "local_id": "D-001",
     "rationale": "User choice at clarify (Q-001); the naming follows .claude/rules/azure.md (rg-stf-<slug>). A personal subscription avoids org approval for OIDC and role assignments.",
@@ -23,6 +24,7 @@
   },
   {
     "consequences": null,
+    "corrects": [],
     "created_at": "2026-09-25T17:20:54Z",
     "local_id": "D-002",
     "rationale": "User choice at clarify (Q-002). It is industry-typical, keeps demo defects easy to trigger, and avoids low/medium noise.",
@@ -42,6 +44,7 @@
   },
   {
     "consequences": "The plan must verify how Container Apps pulls from GHCR (public package, or a registry credential held as a Container Apps secret, never in git).",
+    "corrects": [],
     "created_at": "2026-09-25T17:20:56Z",
     "local_id": "D-003",
     "rationale": "User choice at clarify (Q-003). Required status checks on main already gate the merge. GHCR is free for a public repo and avoids a fixed ACR cost.",
@@ -61,6 +64,7 @@
   },
   {
     "consequences": null,
+    "corrects": [],
     "created_at": "2026-09-25T17:29:23Z",
     "local_id": "D-004",
     "rationale": "trivy-action tags were hijacked in March 2026 (CVE-2026-33634). Digest pins are immutable. Separating the report from the gate makes the gate independent of SARIF severity quirks (research.md R-03..R-05).",
@@ -77,6 +81,7 @@
   },
   {
     "consequences": null,
+    "corrects": [],
     "created_at": "2026-09-25T17:29:25Z",
     "local_id": "D-005",
     "rationale": "Trivy scans uv.lock including transitive dependencies (requirements.txt only == pins, no transitive). Dependabot supports the uv ecosystem (research.md R-01, R-02).",
@@ -91,6 +96,7 @@
   },
   {
     "consequences": "Polish follow-up: try Container Apps Contributor + ManagedEnvironments Contributor in place of Contributor.",
+    "corrects": [],
     "created_at": "2026-09-25T17:29:28Z",
     "local_id": "D-006",
     "rationale": "This is a public repo, so fork-reachable workflows must not hold cloud access. Narrower Container Apps roles exist but their coverage of Terraform's calls is unverified, and RG-scoped Contributor is permitted by the rules (research.md R-12).",
@@ -107,6 +113,7 @@
   },
   {
     "consequences": null,
+    "corrects": [],
     "created_at": "2026-09-25T17:29:31Z",
     "local_id": "D-007",
     "rationale": "Verified against the azurerm container_app docs and the ACA containers doc; the feature request is microsoft/azure-container-apps#1001 (research.md R-09).",
@@ -121,6 +128,7 @@
   },
   {
     "consequences": null,
+    "corrects": [],
     "created_at": "2026-09-25T17:29:33Z",
     "local_id": "D-008",
     "rationale": "GitHub docs: a job skipped by `if:` reports Success and doesn't block a merge even when required. `needs:` works only within one workflow run. Duplicate job names across workflows make checks ambiguous (research.md R-14).",
@@ -135,6 +143,7 @@
   },
   {
     "consequences": null,
+    "corrects": [],
     "created_at": "2026-09-25T17:29:35Z",
     "local_id": "D-009",
     "rationale": "The first 5 GB/month per billing account is free, so the expected cost is $0, and it gives something to inspect when the smoke test fails (research.md R-10).",
